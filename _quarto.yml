@@ -1,0 +1,15 @@
+project:
+  type: website
+
+website:
+  title: "Mini's Model"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: card.qmd
+        text: Today's Card
+      - href: record.qmd
+        text: Record
+      - href: methodology.qmd
+        text: Methodology
